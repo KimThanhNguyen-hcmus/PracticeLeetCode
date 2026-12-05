@@ -236,6 +236,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0389-find-the-difference/) | Easy |
+| [0693-binary-number-with-alternating-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Bracket Sequences
